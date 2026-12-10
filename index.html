@@ -1,5 +1,37 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f47745"><meta name="description" content="爪印，一站式记录宠物健康与成长，发现附近宠友，分享有毛孩子的每一天。"><title>爪印 Pawprints · 每一步成长，都值得被记住</title><link rel="stylesheet" href="style.css"></head><body>
-<aside class="sidebar"><a class="brand" href="#home"><span class="brand-icon">✿</span><span>爪印<small>PAWPRINTS</small></span></a><div class="nav-label">一起，把日子过成故事</div><nav id="navigation"><button data-page="home" class="active"><span>⌂</span> 成长概览</button><button data-page="health"><span>♡</span> 健康档案</button><button data-page="timeline"><span>◷</span> 成长时间线</button><button data-page="nearby"><span>⌖</span> 附近宠友 <i>NEW</i></button><button data-page="community"><span>▧</span> 宠友社区</button></nav><div class="sidebar-note"><span class="note-art">🐾</span><strong>小小爪印，大大世界</strong><p>陪伴的每一天，<br>都是值得珍藏的限定瞬间。</p><button class="text-btn" onclick="openPost()">记录今天的美好 ＋</button></div><div class="sidebar-user"><div class="avatar user-avatar">林</div><div><strong>小林和毛孩子</strong><small>用心陪伴的第 426 天</small></div><button class="icon-btn" aria-label="关于演示" onclick="about()">⋯</button></div></aside>
-<div class="app"><header class="topbar"><div class="breadcrumb">我的养宠空间 <span>/</span> <b id="page-label">成长概览</b></div><div class="header-right"><span class="demo-badge">可交互体验版</span><button class="location-btn" onclick="navigate('nearby')">⌖ <span id="city-label">上海</span></button><button class="notification" aria-label="查看健康提醒" onclick="showReminders()">♧<i></i></button><div class="avatar user-avatar small">林</div></div></header><main id="main"></main><footer>用心记录，让陪伴有迹可循。 <span>示例社区 · 个人记录保存在当前浏览器</span></footer></div>
-<dialog id="dialog"><div id="dialog-content"></div></dialog><div id="toast" role="status"></div><script src="app.js"></script></body></html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f27649">
+  <meta name="description" content="爪印，记录毛孩子的每一步成长。一站式健康档案、成长时间线与同城宠友社区。">
+  <title>爪印 Pawprints · 每一步成长，都值得被记住</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="polish.css?v=2">
+</head>
+<body>
+  <a href="#main" class="skip-link">跳到主要内容</a>
+  <aside class="sidebar">
+    <a class="brand" href="#home" aria-label="爪印，返回成长概览"><span class="brand-icon" data-icon="paw"></span><span>爪印<small>PAWPRINTS</small></span></a>
+    <div class="nav-label">陪伴的每一天，都值得记录</div>
+    <nav id="navigation" aria-label="主要导航">
+      <button data-page="home"><span data-icon="home"></span><span class="nav-text">成长概览</span></button>
+      <button data-page="health"><span data-icon="heart"></span><span class="nav-text">健康档案</span></button>
+      <button data-page="timeline"><span data-icon="clock"></span><span class="nav-text">成长时间线</span></button>
+      <button data-page="nearby"><span data-icon="pin"></span><span class="nav-text">附近宠友</span></button>
+      <button data-page="community"><span data-icon="community"></span><span class="nav-text">宠友社区</span></button>
+    </nav>
+    <div class="sidebar-note"><span class="note-art" data-icon="sparkles"></span><strong>有毛孩子的日子，闪闪发光</strong><p>把一瞬间的小美好，<br>存成很久以后的回忆。</p><button class="text-btn" onclick="openPost()">记录今天的美好 ＋</button></div>
+    <div class="sidebar-user"><div class="avatar user-avatar">林</div><div><strong>小林和毛孩子</strong><small id="sidebar-days">一起认真生活</small></div><button class="icon-btn" aria-label="了解体验版" onclick="about()" data-icon="more"></button></div>
+  </aside>
+  <div class="app">
+    <header class="topbar"><div class="breadcrumb">我的养宠空间 <span>/</span> <b id="page-label">成长概览</b></div><div class="header-right"><span class="demo-badge">体验空间</span><button class="location-btn" onclick="navigate('nearby')"><span data-icon="pin"></span><span id="city-label">上海</span></button><button class="notification" aria-label="查看健康提醒" onclick="showReminders()"><span data-icon="bell"></span><i></i></button><button class="avatar user-avatar small" aria-label="编辑宠物档案" onclick="openProfile()">林</button></div></header>
+    <main id="main" tabindex="-1"></main>
+    <footer><span>每一个小爪印，都是我们一起走过的日子。</span><button class="text-btn" onclick="about()">示例社区 · 记录保存在此浏览器</button></footer>
+  </div>
+  <dialog id="dialog" aria-labelledby="modal-title"><div id="dialog-content"></div></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js?v=2"></script>
+</body>
+</html>
